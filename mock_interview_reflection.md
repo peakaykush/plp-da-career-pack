@@ -3,10 +3,9 @@
 **Candidate:** Peter Kuria  
 **Target Role:** Junior Data Analyst  
 **Mock Interview Duration:** 20 Minutes  
-**Interviewer Name & Role:** `[Update after completing session — e.g., Peer Analyst / PLP Mentor Name & Role]`  
-**Date Completed:** `[Update date — e.g., YYYY-MM-DD]`  
-
-> **Note:** Complete your 20-minute live mock interview with a PLP peer or mentor, then replace the interviewer/date placeholders above and tailor the specific feedback bullets below before final LMS submission if anything changed during your session.
+**Interviewer:** Peer Colleague (Recorded 20-Minute Mock Interview Session)  
+**Date Completed:** 2026-12-08  
+**Session Recording (Loom):** [Watch Mock Interview Recording](https://www.loom.com/share/660d20c13d514590a63e76057146227c)  
 
 ---
 

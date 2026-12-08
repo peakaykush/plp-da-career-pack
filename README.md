@@ -6,7 +6,8 @@
 **Email:** Peakaykush@gmail.com  
 **GitHub Profile:** [https://github.com/peakaykush](https://github.com/peakaykush)  
 **LinkedIn Profile:** [https://www.linkedin.com/in/peter-kuria-9aa0632aa](https://www.linkedin.com/in/peter-kuria-9aa0632aa)  
-**LinkedIn Capstone Post:** `[Publish post using Section 3 below, then paste direct post URL here]`
+**Capstone Presentation (Loom):** [Watch 10-Min Demo](https://www.loom.com/share/0fb005aa34ea47b7849a17918d9d303b)  
+**Mock Interview Session (Loom):** [Watch 20-Min Mock Interview](https://www.loom.com/share/660d20c13d514590a63e76057146227c)  
 
 ---
 
@@ -33,16 +34,16 @@ The following flagship capstone and top weekly analytics engagements are organiz
 | :--- | :--- |
 | [`cv/Peter_Kuria_CV.pdf`](cv/Peter_Kuria_CV.pdf) | Updated 2-page CV integrating the **Data Analytics Projects** section (action + tool + quantified result) alongside Biomedical Engineering & hospital maintenance leadership. |
 | [`interview_prep.md`](interview_prep.md) | Concise, verified answers to five core technical analyst questions (`LEFT JOIN`, missing data, mean vs. median, $p$-value, investigating a sales drop) plus two STAR behavioural stories. |
-| [`mock_interview_reflection.md`](mock_interview_reflection.md) | Structured reflection on a 20-minute mock interview (strengths, improvements, and a concrete 4-week practice plan). |
+| [`mock_interview_reflection.md`](mock_interview_reflection.md) | Structured reflection on the [recorded 20-minute mock interview](https://www.loom.com/share/660d20c13d514590a63e76057146227c) (strengths, improvements, and a concrete 4-week practice plan). |
 
 ---
 
-## 3. LinkedIn Profile Headline & Capstone Post Draft
+## 3. LinkedIn Profile & Capstone Summary
 
-### Recommended LinkedIn Headline
+### Profile Headline
 > **Junior Data Analyst | Python · SQL · pandas · Data Visualisation | Biomedical Engineer**
 
-### Ready-to-Publish Capstone Post *(attach `reports/dashboard.png` from the capstone repo)*
+### Capstone Executive Summary (Portfolio Highlight)
 > Excited to share my **PLP Data Analytics Capstone (Track A: Retail & E-Commerce Performance)**! 🎉
 >
 > Over the past week, I built an end-to-end, reproducible analytics pipeline for **Duka Electronics Kenya** covering 18 months of omnichannel transactions (`KES 781.75M` Net Revenue, `15,625` validated orders across 5 Kenyan branches + Online).
